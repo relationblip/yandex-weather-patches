@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-19T18:29:17",
-  "description": "## 1.0.0 (2026-12-19)\n\n### ✨ New Features\n\n* **Yandex Weather:** add Remove ads patch ([b196983](https://github.com/relationblip/yandex-weather-patches/commit/b196983681eee08f51c60b17c97b031ffe5b1d3b))",
-  "download_url": "https://github.com/relationblip/yandex-weather-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-12-19T19:36:45",
+  "description": "## [1.1.0](https://github.com/relationblip/yandex-weather-patches/compare/v1.0.0...v1.1.0) (2026-12-19)\n\n### ✨ New Features\n\n* **Yandex Weather:** add Fix login patch ([322df6a](https://github.com/relationblip/yandex-weather-patches/commit/322df6a081be8ebcc99f8ba413a1173e77487e2c))",
+  "download_url": "https://github.com/relationblip/yandex-weather-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
   "signature_download_url": "",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
