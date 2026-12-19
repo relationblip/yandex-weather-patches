@@ -1,3 +1,9 @@
+## [1.1.0-dev.1](https://github.com/relationblip/yandex-weather-patches/compare/v1.0.0...v1.1.0-dev.1) (2026-12-19)
+
+### ✨ New Features
+
+* **Yandex Weather:** add Fix login patch ([322df6a](https://github.com/relationblip/yandex-weather-patches/commit/322df6a081be8ebcc99f8ba413a1173e77487e2c))
+
 ## 1.0.0 (2026-12-19)
 
 ### ✨ New Features
