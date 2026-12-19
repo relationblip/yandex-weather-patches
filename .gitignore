@@ -132,3 +132,17 @@ node_modules/
 # Ignore IDEA files
 .idea/
 local.properties
+
+dev.ps1
+morphe-cli.jar
+morphe-data/
+*.apk
+*.apkm
+*.xapk
+
+*.exe
+*.dll
+NOTICE.txt
+audio_dump.txt
+mke2fs.conf
+source.properties

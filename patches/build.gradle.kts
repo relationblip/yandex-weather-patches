@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "io.github.relationblip"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Yandex Weather Patches"
+        description = "Morphe patches for Yandex Weather (removes ads)."
+        source = "git@github.com:relationblip/yandex-weather-patches.git"
+        author = "relationblip"
+        contact = "https://github.com/relationblip/yandex-weather-patches/issues"
+        website = "https://github.com/relationblip/yandex-weather-patches"
         license = "GPLv3"
     }
 }
