@@ -1,12 +1,12 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0** (`main`) · **2 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0** (`main`) · **2 patches** across **1 app** · back to [README](README.md)
 
 ---
 
 ## Яндекс Погода (ru.yandex.weatherplugin)
 
-**Supported versions:** `26.12.30`
+**Supported versions:** `26.12.31`
 
 | Patch | Details |
 |---|---|

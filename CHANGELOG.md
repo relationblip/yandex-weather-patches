@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/relationblip/yandex-weather-patches/compare/v1.1.0...v1.2.0) (2026-12-23)
+
+### ✨ New Features
+
+* update target Yandex Weather version to 26.12.31 ([43bf4e0](https://github.com/relationblip/yandex-weather-patches/commit/43bf4e068be3d36084710c651cf7c40dcc236c8a))
+
 ## [1.1.0](https://github.com/relationblip/yandex-weather-patches/compare/v1.0.0...v1.1.0) (2026-12-19)
 
 ### ✨ New Features
