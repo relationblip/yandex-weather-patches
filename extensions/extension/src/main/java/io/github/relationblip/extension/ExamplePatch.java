@@ -1,4 +1,4 @@
-package app.template.extension;
+package io.github.relationblip.extension;
 
 @SuppressWarnings("unused")
 public class ExamplePatch {

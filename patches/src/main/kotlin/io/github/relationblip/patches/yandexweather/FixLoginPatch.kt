@@ -1,8 +1,8 @@
-package app.template.patches.yandexweather
+package io.github.relationblip.patches.yandexweather
 
 import app.morphe.patcher.patch.document
 import app.morphe.patcher.patch.patch
-import app.template.patches.shared.Constants.COMPATIBILITY_YANDEX_WEATHER
+import io.github.relationblip.patches.shared.Constants.COMPATIBILITY_YANDEX_WEATHER
 import org.w3c.dom.Element
 
 @Suppress("unused")

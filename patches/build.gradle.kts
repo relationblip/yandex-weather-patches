@@ -15,7 +15,7 @@ group = "io.github.relationblip"
 patches {
     about {
         name = "Yandex Weather Patches"
-        description = "Morphe patches for Yandex Weather (removes ads)."
+        description = "Morphe patches for Yandex Weather (removes ads and fixes login)."
         source = "git@github.com:relationblip/yandex-weather-patches.git"
         author = "relationblip"
         contact = "https://github.com/relationblip/yandex-weather-patches/issues"

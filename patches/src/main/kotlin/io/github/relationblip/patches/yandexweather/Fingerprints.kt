@@ -1,4 +1,4 @@
-package app.template.patches.yandexweather
+package io.github.relationblip.patches.yandexweather
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.string
