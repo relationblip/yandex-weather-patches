@@ -113,9 +113,4 @@ tasks {
     named("buildAndroid") {
         dependsOn(checkAndroidApi)
     }
-
-    // Used by gradle-semantic-release-plugin.
-    publish {
-        dependsOn("generatePatchesList")
-    }
 }
