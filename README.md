@@ -21,4 +21,6 @@
 
 ## Disclaimer
 
-This project was vibe-coded for personal use with AI (**Gemini & Google Antigravity**). It is not affiliated with Yandex. Use at your own risk.
+This project was vibe-coded for personal use with AI (**Gemini & Google Antigravity**).
+
+It is not affiliated with Yandex. Use at your own risk.
